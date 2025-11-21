@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": ["high_budget", "portable", "long_battery"],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+  {
+    "name": "Budget Ultrabook",
+    "if": ["low_budget", "office_work", "portable"],
+    "then": "recommend:budget_ultrabook",
+    "priority": 4
+  },
+  {
+    "name": "Midrange Gaming Laptop",
+    "if": ["gaming", "medium_budget"],
+    "then": "recommend:midrange_gaming_laptop",
+    "priority": 5
+  },
+  {
+    "name": "High-end Gaming Laptop",
+    "if": ["gaming", "high_budget"],
+    "then": "recommend:high_end_gaming_laptop",
+    "priority": 5
+  },
+  {
+    "name": "Creative Work RAM",
+    "if": ["creative_work", "portable"],
+    "then": "spec:ram_16_plus",
+    "priority": 3
+  },
+  {
+    "name": "Creative Work Display",
+    "if": ["creative_work", "large_screen"],
+    "then": "spec:display_15_plus_color_accurate",
+    "priority": 3
+  },
+  {
+    "name": "Travel Battery",
+    "if": ["travel_often", "long_battery"],
+    "then": "spec:battery_60wh_plus",
+    "priority": 3
+  },
+  {
+    "name": "macOS Preference",
+    "if": ["prefer_os_macos"],
+    "then": "spec:macos_required",
+    "priority": 2
+  },
+  {
+    "name": "AI Acceleration",
+    "if": ["needs_ai_acceleration"],
+    "then": "spec:gpu_with_tensor_cores",
+    "priority": 4
+  },
+  {
+    "name": "Linux Friendly",
+    "if": ["prefer_os_linux", "office_work"],
+    "then": "spec:linux_friendly_hw",
+    "priority": 2
+  }
+]
+
+
+
